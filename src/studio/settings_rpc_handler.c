@@ -155,7 +155,7 @@ static void send_activity_settings_notification(uint32_t idle_ms,
     int subsystem_idx = get_subsystem_index();
     if (subsystem_idx < 0) {
         LOG_ERR("Failed to get subsystem index");
-        return -ENOENT;
+        return;
     }
     zmk_settings_Notification notification =
         zmk_settings_Notification_init_zero;
